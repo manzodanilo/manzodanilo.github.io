@@ -113,6 +113,7 @@ p { margin: 0 0 16px; max-width: 64ch; }
 }
 .cover { background: var(--navy); padding: 22px 24px 14px; }
 .cover svg { display: block; width: 100%; height: auto; }
+.cover img { display: block; width: 100%; height: auto; background: #FFFFFF; border-radius: 8px; }
 .cover-caption { color: var(--navy-soft); font-size: 13px; margin: 8px 0 0; }
 .project-body { padding: 26px 28px 28px; }
 .badge { display: inline-block; background: #E8EEF7; color: var(--navy); font-size: 13px; font-weight: 500; border-radius: 6px; padding: 2px 10px; margin-bottom: 10px; }
@@ -225,7 +226,7 @@ footer { color: var(--muted); font-size: 14px; padding-top: 24px; border-top: 1p
       <div>
       <p>I am currently training as a Data Analyst, with a background in Economics and Digital Marketing. I enjoy turning messy data into clear stories that support decisions in marketing, operations and finance.</p>
       <p>In 2015, my brother and I co-founded a wine bar in our hometown, and running it is where I developed my strategic thinking. My interest in data grew during a Master in Digital Marketing, E-commerce and CRM at Sole 24 ORE Formazione, building on the descriptive and inferential statistics I studied for my degree in Economics and Business Management.</p>
-      <p>I am now following the Data Science, Analytics and AI Agents program at start2impact, building skills in Excel, SQL (PostgreSQL), Python and data visualization, and using AI tools to support research and analysis.</p>
+      <p>I am now following the Data Science, Analytics and AI Agents program at start2impact, building skills in Excel, SQL (PostgreSQL), Python and data visualization with Data Studio, and using AI tools to support research and analysis.</p>
       <p>After spending time in Ireland to improve my English, I am now looking for internship or junior opportunities in data analysis, and I am open to relocating internationally.</p>
       </div>
       <aside class="glance" aria-label="At a glance">
@@ -233,7 +234,7 @@ footer { color: var(--muted); font-size: 14px; padding-top: 24px; border-top: 1p
         <dl>
           <div><dt>Looking for</dt><dd>Internships and junior data analyst roles</dd></div>
           <div><dt>Based in</dt><dd>Lecce, Italy, open to relocating internationally</dd></div>
-          <div><dt>Main tools</dt><dd>Excel, SQL (PostgreSQL), Python</dd></div>
+          <div><dt>Main tools</dt><dd>Excel, SQL (PostgreSQL), Python, Data Studio</dd></div>
           <div><dt>Languages</dt><dd>Italian (native)<br>English (limited working proficiency)</dd></div>
         </dl>
       </aside>
@@ -245,11 +246,11 @@ footer { color: var(--muted); font-size: 14px; padding-top: 24px; border-top: 1p
       <div class="skill-groups">
         <div class="skill-group">
           <h3>Data tools</h3>
-          <ul class="chips"><li>Excel</li><li>SQL (PostgreSQL)</li><li>Python</li><li>AI tools for research</li></ul>
+          <ul class="chips"><li>Excel</li><li>SQL (PostgreSQL)</li><li>Python</li><li>Data Studio</li><li>Google Sheets</li><li>AI tools for research</li></ul>
         </div>
         <div class="skill-group">
           <h3>Analysis</h3>
-          <ul class="chips"><li>Descriptive statistics</li><li>Inferential statistics</li><li>Data cleaning</li><li>Data visualization</li></ul>
+          <ul class="chips"><li>Descriptive statistics</li><li>Inferential statistics</li><li>Data cleaning</li><li>Data visualization</li><li>Dashboards</li></ul>
         </div>
         <div class="skill-group">
           <h3>Business</h3>
@@ -379,6 +380,29 @@ footer { color: var(--muted); font-size: 14px; padding-top: 24px; border-top: 1p
             <div class="project-links">
               <a href="https://github.com/manzodanilo/Airbnb-guests-and-sustainable-mobility" target="_blank" rel="noopener">View on GitHub</a>
               <a href="https://github.com/manzodanilo/Airbnb-guests-and-sustainable-mobility/raw/main/airbnb-guests-and-sustainable-mobility.xlsx">Download the Excel file</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project compact">
+          <div class="cover">
+            <img src="datastudio-map.png" width="976" height="624" loading="lazy" alt="World map from the Looker Studio dashboard: share of plant-based foods in the diet by country, from 0.9 percent to 19.3 percent, with the darkest shades in North Africa, the Middle East and East Asia">
+            <p class="cover-caption">Plant-based foods as a share of diet, by country (dashboard map)</p>
+          </div>
+          <div class="project-body">
+            <h3>Food consumption and obesity dashboard</h3>
+            <p>An interactive Data Studio dashboard on diet and obesity in 170 countries: maps and a heat-map table compare 11 food categories, blended data and calculated fields group foods into animal and plant products, and a combo chart compares diet and obesity rate. The link between diet and obesity is an association, not a cause.</p>
+            <div class="findings">
+              <div class="finding"><strong>20.8%</strong><span>of food consumption in Finland is milk, while meat is only 3.5%</span></div>
+              <div class="finding"><strong>14.0% vs 6.8%</strong><span>animal products in the diet of the 50 most obese countries versus the 50 least obese</span></div>
+              <div class="finding"><strong>0 = missing</strong><span>countries with obesity recorded as 0 were treated as missing data and excluded</span></div>
+            </div>
+            <ul class="tools" aria-label="Tools used">
+              <li>Data Studio</li><li>Google Sheets</li><li>Data blending</li><li>Calculated fields</li><li>Data visualization</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/manzodanilo/data-studio-cibo-obesita" target="_blank" rel="noopener">View on GitHub</a>
+              <a href="https://datastudio.google.com/reporting/9e049928-e0ba-4dfd-9f07-0300fda125e3" target="_blank" rel="noopener">Open the dashboard</a>
             </div>
           </div>
         </article>
